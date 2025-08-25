@@ -49,10 +49,5 @@
 			<version>7.11.0</version>
 			<scope>test</scope>
 		</dependency>
-		<dependency>
-			<groupId>com.cg.pom</groupId>
-			<artifactId>POM_SauceDemo</artifactId>
-			<version>0.0.1-SNAPSHOT</version>
-		</dependency>
 </dependencies>
 </project>
